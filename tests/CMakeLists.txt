@@ -8,12 +8,12 @@ FetchContent_Declare(
 
 FetchContent_MakeAvailable(unity)
 
-add_executable(gpio_uchal_tests 
+add_executable(uhal_gpio_tests
   gpio_uchal_tests.c)
 
-target_link_libraries(gpio_uchal_tests
+target_link_libraries(uhal_gpio_tests
   PRIVATE
     unity
-    uchal::uchal)
+    uhal::uhal)
 
-add_test(NAME gpio_uchal_tests COMMAND $<TARGET_FILE:gpio_uchal_tests>)
+add_test(NAME uhal_gpio_tests COMMAND $<TARGET_FILE:uhal_gpio_tests>)
